@@ -1,0 +1,3 @@
+file:data/melody.mp3 results/06/melody.mp3
+file:data/waltz.mp3 results/06/waltz.mp3
+file:data/echo.mp3 results/06/echo.mp3
